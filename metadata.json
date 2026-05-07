@@ -1,0 +1,14 @@
+{
+  "name": "EZIGBO AHIA",
+  "description": "A high-converting AI-powered social commerce platform for viral product discovery and instant purchasing in Nigeria.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Recommendations",
+    "Social Commerce",
+    "TikTok-style Feed"
+  ]
+}
